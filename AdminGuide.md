@@ -105,12 +105,17 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 </tr>
 <tr>
 <td>yugong.table.white&nbsp;</td>
-<td>需要同步表，白名单，定义需要同步的表&nbsp;<br />几点说明：&nbsp;<br />1. 表名不支持正则.&nbsp;<br />2. 表明为schema+table name组成，多个表可加逗号分隔&nbsp;<br />3. 如果白名单为空，代表整个库所有表，否则按指定的表进行同步</td>
+<td>需要同步表，白名单，定义需要同步的表&nbsp;<br />几点说明：&nbsp;<br />1. 表名支持like匹配,比如'%'匹配一个或者多个字符,下划线'_'匹配单个字符,可以通过单斜杠\进行转义符定义.&nbsp;<br />2. 表明为schema+table name组成，多个表可加逗号分隔&nbsp;<br />3. 如果白名单为空，代表整个库所有表，否则按指定的表进行同步<br/>
+
+例子: <br/>
+1. yugong_example_% (可以匹配yugong_example打头的字符串)<br/>
+2. alibaba.yugong_example_test_ (可以匹配alibaba.yugong_example_test1 / alibaba.yugong_example_test2)<br/>
+</td>
 <td>无</td>
 </tr>
 <tr>
 <td>yugong.table.black</td>
-<td>需要同步表，黑名单，需要忽略同步的表&nbsp;<br />几点说明：&nbsp;<br />1. 表名不支持正则.&nbsp;&nbsp;<br />2. 表明为schema+table name组成，多个表可加逗号分隔&nbsp;</td>
+<td>需要同步表，黑名单，需要忽略同步的表&nbsp;<br />配置方式可参考yugong.table.white</td>
 <td>无&nbsp;</td>
 </tr>
 <tr>
