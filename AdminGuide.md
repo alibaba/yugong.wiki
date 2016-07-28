@@ -184,6 +184,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 <td>true</td>
 </tr>
 <tr>
+<td>yugong.extractor.concurrent.global</td>
+<td>extractor是启用全局线程池模式,如果true代表所有extractor任务都使用一组线程池,线程池大小由concurrent.size控制&nbsp;</td>
+<td>false</td>
+</tr>
+<tr>
 <td>yugong.extractor.concurrent.size</td>
 <td>允许并行处理的线程数，需要先开启concurrent.enable该参数才会生效</td>
 <td>20</td>
@@ -217,6 +222,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 <td>yugong.applier.concurrent.enable</td>
 <td>applier是否开启并行处理&nbsp;</td>
 <td>true</td>
+</tr>
+<tr>
+<td>yugong.applier.concurrent.global</td>
+<td>applier是启用全局线程池模式,如果true代表所有applier任务都使用一组线程池,线程池大小由concurrent.size控制&nbsp;</td>
+<td>false</td>
 </tr>
 <tr>
 <td>yugong.applier.concurrent.size&nbsp;</td>
