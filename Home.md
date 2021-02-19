@@ -28,7 +28,7 @@
 <!--EndFragment--></li>
 <li><!--StartFragment-->&nbsp;instance分为三部分<br />a.&nbsp; <!--StartFragment-->extractor &nbsp;(从源数据库上提取数据，可分为全量/增量实现)<!--EndFragment--><br />b.&nbsp; <!--StartFragment-->translator &nbsp;(将源库上的数据按照目标库的需求进行自定义转化)<!--EndFragment--><br />c. &nbsp;applier<!--EndFragment-->&nbsp; (将数据更新到目标库，可分为全量/增量/对比的实现<!--EndFragment-->)</li>
 </ol>
-<h1>产品架构</h1>
+<h1>方案设计</h1>
 <p>See the page for dev design: [[DevDesign]]</p>
 <h1>快速开始</h1>
 <p>See the page for quick start: &nbsp;[[QuickStart]]</p>
