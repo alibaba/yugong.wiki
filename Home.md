@@ -41,11 +41,6 @@
 <li>yugong简单介绍ppt : &nbsp;<a href="https://github.com/alibaba/yugong/blob/master/docs/yugong_Intro.ppt?raw=true">ppt</a></li>
 <li><a href="https://www.aliyun.com/product/drds">分布式关系型数据库服务DRDS</a> (前身为阿里巴巴公司的Cobar/TDDL的演进版本, 基本原理为MySQL分库分表)</li>
 </ol>
-<h1>交流渠道</h1>
+<h1>交流群</h1>
 <p>先加管理员，后拉群</p>
 <img src="https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg" height="30%" width="30%"/>
-<h1>问题反馈</h1>
-<ol>
-<li><span style="line-height: 21px;">邮件交流： jianghang115@gmail.com</span></li>
-<li><span style="line-height: 21px;">报告issue：<a href="https://github.com/alibaba/yugong/issues">issues</a></span></li>
-</ol>
