@@ -28,13 +28,13 @@
 <!--EndFragment--></li>
 <li><!--StartFragment-->&nbsp;instance分为三部分<br />a.&nbsp; <!--StartFragment-->extractor &nbsp;(从源数据库上提取数据，可分为全量/增量实现)<!--EndFragment--><br />b.&nbsp; <!--StartFragment-->translator &nbsp;(将源库上的数据按照目标库的需求进行自定义转化)<!--EndFragment--><br />c. &nbsp;applier<!--EndFragment-->&nbsp; (将数据更新到目标库，可分为全量/增量/对比的实现<!--EndFragment-->)</li>
 </ol>
-<h1>DevDesign</h1>
+<h1>产品架构</h1>
 <p>See the page for dev design: [[DevDesign]]</p>
-<h1>QuickStart</h1>
+<h1>快速开始</h1>
 <p>See the page for quick start: &nbsp;[[QuickStart]]</p>
-<h1>AdminGuide</h1>
+<h1>运维手册</h1>
 <p>See the page for admin deploy guide: [[AdminGuide]]</p>
-<h1>Performance</h1>
+<h1>性能报告</h1>
 <p>See the page for yugong performance : [[Performance]]</p>
 <h1>相关资料</h1>
 <ol>
@@ -48,3 +48,6 @@
 <li><span style="line-height: 21px;">新浪微博： agapple0002</span></li>
 <li><span style="line-height: 21px;">报告issue：<a href="https://github.com/alibaba/yugong/issues">issues</a></span></li>
 </ol>
+<h1>交流渠道</h1>
+<p>先加管理员，后拉群</p>
+<img src="https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system.jpeg" height="30%" width="30%"/>
